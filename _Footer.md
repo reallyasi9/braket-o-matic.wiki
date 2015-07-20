@@ -1,0 +1,1 @@
+content copyright \<the|admins\>
