@@ -1,4 +1,4 @@
-[[Team]]s should be the simplest data structure in the code base, because they are essentially static representations of the data that live in the [[DataStore]].  The basic elements of a Team are simple, and revolve mostly around the display of the team on the client side:
+Teams should be the simplest data structure in the code base, because they are essentially static representations of the data that live in the [[DataStore]].  The basic elements of a Team are simple, and revolve mostly around the display of the team on the client side:
 
 * Name
 * Logo
